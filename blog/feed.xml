@@ -6,11 +6,80 @@
     <atom:link href="https://fabionogales.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Blog de Fabio Nogales: herramientas y flujos de trabajo para producir video y contenido con IA, explicados desde la práctica.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <image>
       <url>https://fabionogales.com/assets/img/icons/icon-512.png</url>
       <title>Fabio AI Lab · Blog de Fabio Nogales</title>
       <link>https://fabionogales.com/blog/</link>
     </image>
+    <item>
+      <title>Empecé a hacer UGC sin saber hablar a cámara: mi flujo de trabajo</title>
+      <link>https://fabionogales.com/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/</link>
+      <guid isPermaLink="true">https://fabionogales.com/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Fabio Nogales</dc:creator>
+      <category>Herramientas y flujos</category>
+      <description>Cómo pasé de no hablar a cámara a ser la cara del contenido en una startup de IA, la rutina que seguí y qué es el UGC para productos de IA.</description>
+      <media:content url="https://fabionogales.com/assets/img/fabio-about.jpg" medium="image"/>
+      <content:encoded><![CDATA[<p><img src="https://fabionogales.com/assets/img/fabio-about.jpg" alt="Fabio Nogales escribiendo notas en una libreta frente a su laptop, en un escritorio de madera rodeado de plantas" style="max-width:100%;height:auto"></p><p>Una startup de IA generativa necesitaba contenido UGC. Yo nunca había hablado a una cámara. Terminé siendo la cara del contenido.</p>
+<p>No fue elegante. Fue práctico e incómodo. Pero me dejó un flujo de trabajo que tú también puedes copiar, sea cual sea tu producto.</p>
+<h2>Lo que me frenaba</h2>
+<p>Creaba anuncios en formato UGC adaptados a las promociones y funciones de la plataforma, por ejemplo Black Friday o una función nueva. También escribía guiones adaptados a lo que estaba en tendencia en IA.</p>
+<p>Tres cosas me frenaban:</p>
+<ul>
+<li>Los nervios frente a la cámara.</li>
+<li>Escribir guiones adaptados a las tendencias de IA. Era lo más difícil.</li>
+<li>No saber cómo empezar a editar.</li>
+</ul>
+<p>Ninguna se resolvió leyendo. Se resolvieron haciendo, todos los días, con una rutina.</p>
+<h2>La rutina de 2 horas</h2>
+<p>Le dedicaba entre una hora y media y dos horas al día. Estos son los pasos:</p>
+<ol>
+<li><strong>Investiga qué está en tendencia.</strong> En mi caso, tendencias de IA. Yo las scrapeaba. Si tu producto es de otro mundo, haz lo mismo con tu nicho.</li>
+<li><strong>Estudia a los creadores que te inspiran.</strong> Mira cómo abren, cómo hablan, cómo cierran.</li>
+<li><strong>Encuentra tu forma de hablar.</strong> No la de ellos. La tuya.</li>
+<li><strong>Graba, mejora, repite.</strong> Escribe el guion, grábate, mira el resultado y ajusta.</li>
+</ol>
+<blockquote>
+<p>La confianza no llegó antes de grabar. Llegó grabando.</p>
+</blockquote>
+<p>No esperes a sentirte listo para hablar a cámara. Primero grabas, y la confianza llega después.</p>
+<h2>Qué es UGC y por qué importa para productos de IA</h2>
+<p>UGC es el formato de marketing de videos al estilo creador que se está volviendo popular en redes para promocionar herramientas o software nuevos hechos con IA, los productos AI-native.</p>
+<p>Una persona real que muestra el producto y habla como habla la gente. Eso es lo que lo diferencia de un anuncio de estudio.</p>
+<p>Para una startup de IA tiene sentido: el producto es nuevo, hay que explicarlo, y suele convencer más quien lo usa y lo cuenta que quien lo anuncia.</p>
+<h2>Mis herramientas, y por qué no me caso con ninguna</h2>
+<p>Empecé con IA generativa en local: hice todo mi trabajo, imágenes y video, en mi propia computadora con dos plataformas, A1111 (AUTOMATIC1111) y ComfyUI. Al principio la calidad del video era mala, pero los modelos mejoraron.</p>
+<p>Con ComfyUI hice video a video: tomar un video real y cambiar el entorno. Con eso produje un videoclip para un artista emergente y conseguí clientes freelance.</p>
+<p>También exploré Pinokio, un panel muy popular que reúne muchas aplicaciones de IA en local. Ahí jugué con modelos locales de texto a voz y de lipsync.</p>
+<p>Un año después, las plataformas online ya eran más rápidas, más baratas y mejores que mi configuración local. Mi configuración local dejó de tener ventaja. De ahí salen tres lecciones:</p>
+<ul>
+<li><strong>No te cases con la herramienta.</strong> La herramienta caduca. El criterio no.</li>
+<li><strong>Escribir prompts no bastaba.</strong> Armé GPTs y Gems inspirados en la cámara, el color y el movimiento de los videoclips de artistas urbanos internacionales. Así mis prompts hablaban como un director, no como un usuario.</li>
+<li><strong>Prueba todos los días.</strong> Un tipo de contenido a la vez: imagen, video, avatares, producto, comida, UGC. Así sé qué funciona sin adivinar.</li>
+</ul>
+<h2>La lección que no vi venir</h2>
+<p>Yo creaba contenido para una audiencia mexicana desde Bolivia. Llegar a esa audiencia fue más lento de lo que esperaba.</p>
+<p>Un buen guion no basta si no llega a quien tiene que llegar. Lo aprendí a la fuerza:</p>
+<blockquote>
+<p>El mejor guion no sirve si le habla a la persona equivocada.</p>
+</blockquote>
+<p>El contenido hay que pensarlo para donde está tu audiencia real, no para donde estás tú. Piensa en cómo habla, qué referencias tiene y qué le importa.</p>
+<h2>Lo que me llevo</h2>
+<p>Si estás empezando, o si diriges a quien empieza, este es el resumen:</p>
+<ul>
+<li>Reserva una hora y media o dos al día y hazlo constante.</li>
+<li>Investiga tendencias con datos, no con intuición.</li>
+<li>Estudia a otros creadores, pero busca tu propia voz.</li>
+<li>Graba antes de sentirte listo.</li>
+<li>Piensa cada guion para tu audiencia real.</li>
+<li>Prueba un tipo de contenido a la vez.</li>
+<li>No te cases con ninguna herramienta.</li>
+</ul>
+<h2>Lo que viene</h2>
+<p>Estoy enfocado en anuncios con IA que venden. Iré compartiendo las herramientas que pruebo, mis experimentos y lo que voy aprendiendo, incluidos los errores.</p>
+<p>Si quieres seguirlo, suscríbete a <strong>Fabio AI Lab</strong>, la newsletter de este blog. Y si quieres ver en qué trabajo, <a href="https://fabionogales.com/">esta es la web de Fabio AI</a>.</p>
+<p><a href="https://fabionogales.com/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/">Leer en fabionogales.com</a></p>]]></content:encoded>
+    </item>
   </channel>
 </rss>

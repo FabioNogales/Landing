@@ -1,13 +1,13 @@
 ---
 title: "Empecé a hacer UGC sin saber hablar a cámara: mi flujo de trabajo"
 description: "Cómo pasé de no hablar a cámara a ser la cara del contenido en una startup de IA, la rutina que seguí y qué es el UGC para productos de IA."
-date: 2026-11-24
+date: 2026-12-01
 category: herramientas-y-flujos
 slug: empece-a-hacer-ugc-sin-saber-hablar-a-camara
 cover: /assets/img/fabio-about.jpg
 coverAlt: "Fabio Nogales escribiendo notas en una libreta frente a su laptop, en un escritorio de madera rodeado de plantas"
-tags: ["ugc", "contenido con ia", "flujo de trabajo", "guiones"]
-draft: true
+tags: ["ugc", "contenido con ia", "flujo de trabajo", "guiones", "ia local"]
+draft: false
 ---
 
 Una startup de IA generativa necesitaba contenido UGC. Yo nunca había hablado a una cámara. Terminé siendo la cara del contenido.
@@ -49,9 +49,11 @@ Para una startup de IA tiene sentido: el producto es nuevo, hay que explicarlo, 
 
 ## Mis herramientas, y por qué no me caso con ninguna
 
-Empecé generando imágenes con Stable Diffusion en mi propia computadora. Después, video, también en local. Al principio la calidad era mala, pero los modelos mejoraron.
+Empecé con IA generativa en local: hice todo mi trabajo, imágenes y video, en mi propia computadora con dos plataformas, A1111 (AUTOMATIC1111) y ComfyUI. Al principio la calidad del video era mala, pero los modelos mejoraron.
 
 Con ComfyUI hice video a video: tomar un video real y cambiar el entorno. Con eso produje un videoclip para un artista emergente y conseguí clientes freelance.
+
+También exploré Pinokio, un panel muy popular que reúne muchas aplicaciones de IA en local. Ahí jugué con modelos locales de texto a voz y de lipsync.
 
 Un año después, las plataformas online ya eran más rápidas, más baratas y mejores que mi configuración local. Mi configuración local dejó de tener ventaja. De ahí salen tres lecciones:
 
