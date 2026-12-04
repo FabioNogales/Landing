@@ -27,6 +27,9 @@ assets/video/raw/
 assets/img/bts/*
 !assets/img/bts/.gitkeep
 
+# Portadas originales de videos UGC: no versionar ni publicar. Las optimizadas van en assets/img/blog/<slug>/
+assets/img/BTS UGC/
+
 # Firebase
 .firebase/
 firebase-debug.log
