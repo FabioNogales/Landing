@@ -34,8 +34,30 @@ eleventyComputed:
     {%- if draft %}<p class="post__draft">Borrador · no se publica</p>{% endif %}
     <h1 class="post__title display">{{ title }}</h1>
     <p class="post__desc">{{ description }}</p>
-    <p class="post__meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | fechaEs }}</time><span aria-hidden="true">·</span><a href="/blog/categoria/{{ cat.slug }}/">{{ cat.name }}</a><span aria-hidden="true">·</span><span>{{ content | readingTime }}</span></p>
+    <p class="post__meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | fechaEs }}</time><span aria-hidden="true">·</span><a href="/blog/categoria/{{ cat.slug }}/">{{ cat.name }}</a><span aria-hidden="true">·</span><span>{{ content | readingTime }}</span>{% if audio %}<span aria-hidden="true">·</span><a href="#resumen-audio">Audio {{ audioDuration }}</a>{% endif %}</p>
   </header>
+  {%- if audio %}
+  <section class="audiobox container-narrow" id="resumen-audio" aria-labelledby="audiobox-title">
+    <div class="audiobox__head">
+      <p class="audiobox__label" id="audiobox-title">Escucha el resumen</p>
+      <p class="audiobox__times"><span>Resumen en audio <b>{{ audioDuration }}</b></span><span aria-hidden="true">·</span><span>Lectura <b>{{ content | readingMinutes }} min</b></span></p>
+    </div>
+    <audio class="audiobox__player" controls preload="none" aria-label="Resumen en audio: {{ title }}">
+      <source src="{{ audio | audioCheck(audioDuration, page.url) }}" type="audio/mpeg">
+      <a href="{{ audio }}">Descargar el resumen en audio (MP3)</a>
+    </audio>
+    {%- set transcript = page.url | audioTranscript %}
+    {%- if transcript.length %}
+    <details class="audiobox__transcript">
+      <summary>Ver transcripción</summary>
+      {%- for line in transcript %}
+      <p>{{ line }}</p>
+      {%- endfor %}
+    </details>
+    {%- endif %}
+    <p class="audiobox__note">Narrado con mi voz clonada con IA.</p>
+  </section>
+  {%- endif %}
   {%- if cover %}
   <figure class="post__cover">
     <img src="{{ cover }}" alt="{{ coverAlt }}" fetchpriority="high" decoding="async">

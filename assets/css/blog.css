@@ -106,6 +106,26 @@
 .post__cover { width: min(1040px, 100% - var(--gutter) * 2); margin: 40px auto 0; border-radius: var(--r-card); overflow: hidden; aspect-ratio: 16 / 9; background: var(--bone); }
 .post__cover img { width: 100%; height: 100%; object-fit: cover; }
 
+/* Audio summary (only when the post has "audio" in its front matter) */
+.audiobox {
+  margin-top: 28px; padding: clamp(18px, 3vw, 26px); border-radius: var(--r-card); background: var(--bone);
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; scroll-margin-top: 96px;
+}
+.audiobox__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
+.audiobox__label { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; }
+.audiobox__label::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--orange); }
+.audiobox__times { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 14px; color: var(--gray-600); }
+.audiobox__times b { font-weight: 600; color: var(--black); font-variant-numeric: tabular-nums; }
+.audiobox__player { display: block; width: 100%; min-width: 0; height: 48px; border-radius: var(--r-pill); color-scheme: light; }
+.audiobox__player::-webkit-media-controls-panel { background: var(--white); }
+.audiobox__player:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.audiobox__transcript { font-size: 15px; line-height: 1.6; color: #1a1a1a; }
+.audiobox__transcript summary { cursor: pointer; width: fit-content; padding: 4px 0; font-weight: 600; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.audiobox__transcript summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
+.audiobox__transcript p { margin-top: .7em; max-width: 68ch; overflow-wrap: break-word; }
+.audiobox__note { font-size: 13px; color: var(--gray-600); }
+.audiobox + .post__cover { margin-top: 24px; }
+
 /* Prose */
 .prose { margin-top: 40px; font-size: 18px; line-height: 1.7; color: #1a1a1a; letter-spacing: -.005em; }
 .prose > * { max-width: 68ch; }
@@ -137,6 +157,11 @@
 .prose__figure { margin: 2em 0; }
 .prose__figure img { width: 100%; height: auto; max-height: min(80vh, 760px); object-fit: contain; border-radius: 16px; background: var(--bone); }
 .prose figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--gray-600); }
+
+/* Video cover gallery (shortcode "galeria") */
+.prose .gallery { margin: 2em 0; }
+.gallery__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.prose .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 14px; background: var(--bone); }
 
 /* Instagram reel link card (no third-party embed script) */
 .reel-card { margin: 2em 0; }
@@ -191,6 +216,8 @@
   .post { padding-top: 112px; }
   .prose { font-size: 17px; }
   .post__cover { border-radius: 18px; }
+  .audiobox { border-radius: 18px; }
+  .gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .nl__row { flex-direction: column; }
   .nl__btn { width: 100%; }
   .pager { grid-template-columns: 1fr; }

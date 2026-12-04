@@ -59,6 +59,9 @@ eleventyExcludeFromCollections: true
       <p style="margin:0 0 12px;{{ F_BODY | safe }}font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#646464;">{{ cat.name }} · {{ post.date | fechaEs }}</p>
       <h1 style="margin:0 0 14px;{{ F_DISPLAY | safe }}font-size:34px;line-height:1.05;font-weight:800;letter-spacing:-1px;color:#000000;">{{ post.data.title }}</h1>
       <p style="margin:0 0 8px;{{ F_BODY | safe }}font-size:18px;line-height:1.5;color:#646464;">{{ post.data.description }}</p>
+      {%- if post.data.audio %}
+      <p style="margin:14px 0 0;{{ F_BODY | safe }}font-size:15px;line-height:1.5;color:#646464;"><a href="{{ postUrl }}#resumen-audio" style="color:#E85002;font-weight:700;text-decoration:underline;">Escucha el resumen</a> · Audio {{ post.data.audioDuration }} · Lectura {{ post.templateContent | readingMinutes }} min</p>
+      {%- endif %}
     </td></tr>
 
     <!-- Body -->

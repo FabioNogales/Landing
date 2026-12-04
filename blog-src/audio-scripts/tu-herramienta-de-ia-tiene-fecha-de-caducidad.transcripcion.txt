@@ -1,0 +1,22 @@
+Tu herramienta de inteligencia artificial tiene fecha de caducidad.
+Google Flow retira el 5 de diciembre tres modelos.
+Son Veo 3.1 Fast, Veo 3.1 Quality y Omni Flash 1.1.
+Los reemplazos, Omni Flash 1.2 y Veo Lite, no son iguales.
+Omni hace clips de 3 a 10 segundos; con plan Google AI, hasta 15.
+Algunas funciones solo están en ciertas regiones.
+Lite se queda en 720p, sin edición video a video ni extensión.
+Antes de migrar, prueba tu brief en los dos.
+Yo dejé de correr todo en local: mi RTX 4070, de 12 GB, no me alcanza.
+En mis proyectos, los modelos locales no me dieron la calidad ni la velocidad de los servidores online o las grandes empresas.
+Me mantengo al día en YouTube, con Roberto Nickson, Matt Wolfe y Rourke, entre otros.
+Gemini explica y X.com avisa.
+Hoy uso Nano Banana Pro o GPT Image para imagen.
+Para video, Omni Flash 1.2 y MAGI-2.
+Para UGC, me grabo yo o uso avatares en Flow.
+La sorpresa fue MAGI-2: en mis pruebas se acerca a Seedance 2.5, con Claude Code como apoyo creativo.
+Hay proveedores a unos 8 centavos de dólar por segundo en 1080p. El precio cambia.
+Ser versátil no es usar todo.
+Entérate, prueba rápido, quédate con lo que funciona y suelta lo demás.
+Las herramientas cambian. El criterio se queda.
+¿Cuál fue la última herramienta que cambiaste? Respóndeme en LinkedIn.
+Y suscríbete a Fabio AI Lab.

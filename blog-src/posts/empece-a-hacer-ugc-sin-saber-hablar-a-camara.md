@@ -47,18 +47,25 @@ Una persona real que muestra el producto y habla como habla la gente. Eso es lo 
 
 Para una startup de IA tiene sentido: el producto es nuevo, hay que explicarlo, y suele convencer más quien lo usa y lo cuenta que quien lo anuncia.
 
+{% galeria
+  "/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-contenido-ia.jpg", "Portada vertical: Fabio sentado en su set con luces verdes y turquesa, gorro de tela, tirantes y una laptop, con el título Contenido IA, redes sociales",
+  "/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-canta-y-baila.jpg", "Portada vertical: Fabio sonríe a cámara con un micrófono de mano y una laptop, con el título Canta y baila, Motion Control",
+  "/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-controlas-la-ia.jpg", "Portada vertical: Fabio habla a cámara con un micrófono pequeño, con la pregunta ¿Controlas la IA o ella te controla?",
+  "/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-trend-ia-pintura.jpg", "Portada vertical: Fabio convertido con IA en una pintura al óleo de pinceladas gruesas, con el título New Trend AI, Motion Control"
+%}
+
 ## Mis herramientas, y por qué no me caso con ninguna
 
-Empecé con IA generativa en local: hice todo mi trabajo, imágenes y video, en mi propia computadora con dos plataformas, A1111 (AUTOMATIC1111) y ComfyUI. Al principio la calidad del video era mala, pero los modelos mejoraron.
+Empecé con IA generativa en local: hice todo mi trabajo, imágenes y video, en mi propia computadora con dos plataformas, [A1111 (AUTOMATIC1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui) y [ComfyUI](https://www.comfy.org/). Al principio la calidad del video era mala, pero los modelos mejoraron.
 
 Con ComfyUI hice video a video: tomar un video real y cambiar el entorno. Con eso produje un videoclip para un artista emergente y conseguí clientes freelance.
 
-También exploré Pinokio, un panel muy popular que reúne muchas aplicaciones de IA en local. Ahí jugué con modelos locales de texto a voz y de lipsync.
+También exploré [Pinokio](https://pinokio.co/), un panel muy popular que reúne muchas aplicaciones de IA en local. Ahí jugué con modelos locales de texto a voz y de lipsync.
 
-Un año después, las plataformas online ya eran más rápidas, más baratas y mejores que mi configuración local. Mi configuración local dejó de tener ventaja. De ahí salen tres lecciones:
+Un año después, las plataformas online, incluidas las de las grandes empresas, ya eran más rápidas, más baratas y mejores que mi configuración local. Mi configuración local dejó de tener ventaja. De ahí salen tres lecciones:
 
 - **No te cases con la herramienta.** La herramienta caduca. El criterio no.
-- **Escribir prompts no bastaba.** Armé GPTs y Gems inspirados en la cámara, el color y el movimiento de los videoclips de artistas urbanos internacionales. Así mis prompts hablaban como un director, no como un usuario.
+- **Escribir prompts no bastaba.** Armé [GPTs](https://help.openai.com/en/articles/8554397-creating-a-gpt) y [Gems](https://support.google.com/gemini/answer/15146780) inspirados en la cámara, el color y el movimiento de los videoclips de artistas urbanos internacionales. Así mis prompts hablaban como un director, no como un usuario.
 - **Prueba todos los días.** Un tipo de contenido a la vez: imagen, video, avatares, producto, comida, UGC. Así sé qué funciona sin adivinar.
 
 ## La lección que no vi venir
@@ -88,3 +95,11 @@ Si estás empezando, o si diriges a quien empieza, este es el resumen:
 Estoy enfocado en anuncios con IA que venden. Iré compartiendo las herramientas que pruebo, mis experimentos y lo que voy aprendiendo, incluidos los errores.
 
 Si quieres seguirlo, suscríbete a **Fabio AI Lab**, la newsletter de este blog. Y si quieres ver en qué trabajo, [esta es la web de Fabio AI](/).
+
+## Fuentes
+
+- [A1111 (AUTOMATIC1111), repositorio en GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
+- [ComfyUI](https://www.comfy.org/)
+- [Pinokio](https://pinokio.co/)
+- [GPTs, centro de ayuda de OpenAI](https://help.openai.com/en/articles/8554397-creating-a-gpt)
+- [Gems, Ayuda de las aplicaciones de Gemini](https://support.google.com/gemini/answer/15146780)

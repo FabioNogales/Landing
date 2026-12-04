@@ -9,6 +9,7 @@ blog-src/
   _data/categories.json      categorías (hoy: herramientas-y-flujos)
   _includes/                 layouts (base, post), nav, footer, newsletter, tarjetas
   posts/*.md                 artículos (posts.11tydata.mjs = valores por defecto)
+  audio-scripts/             guiones y transcripciones del resumen en audio (no se publica)
   index.njk · categoria.njk · feed.njk · sitemap.njk
 assets/css/blog.css · assets/js/blog.js (formulario de la newsletter; solo se carga si hay formAction)
   email.njk                  versión email de cada post → blog-src/email-out/<slug>.html (no se publica)
@@ -36,12 +37,49 @@ Texto en Markdown: ## subtítulos, listas, > citas, `código`, ![alt](/ruta.jpg)
 
 {% figura "/assets/img/process/post-01.jpg", "Texto alternativo", "Pie de foto" %}
 {% reel "https://www.instagram.com/reel/XXXX/", "Título del reel", "Descripción opcional" %}
+{% galeria
+  "/assets/img/blog/mi-articulo/uno.jpg", "Texto alternativo 1",
+  "/assets/img/blog/mi-articulo/dos.jpg", "Texto alternativo 2"
+%}
 ```
+
+`galeria` muestra portadas verticales (9:16) en 4 columnas en escritorio y 2 en móvil, con el pie "Portadas de mis videos" y el enlace a Instagram; funciona mejor con 4 imágenes. Publica solo copias optimizadas (lado mayor ≤ 900 px, < 120 KB, sin metadatos) en `assets/img/blog/<slug>/`. La carpeta de originales `assets/img/BTS UGC/` está excluida de Git y de Firebase.
+
+Los enlaces externos escritos en Markdown se abren en pestaña nueva (`target="_blank" rel="noopener"`). Enlaza cada modelo, herramienta o referente sobre su nombre y cierra el artículo con una lista `## Fuentes`.
 
 `blog-src/posts/ejemplo.md` es una plantilla con todos los elementos (siempre `draft: true`).
 Para añadir una categoría: nueva entrada en `_data/categories.json` (slug, name, description) y usar ese slug en `category`.
 
 **Borradores:** con `draft: true` el post no genera página ni aparece en el listado, el feed ni el sitemap.
+
+## Resumen en audio
+
+Es opcional. Si el front matter tiene `audio` y `audioDuration`, el artículo muestra arriba la caja "Escucha el resumen" (duración del audio y tiempo de lectura, reproductor, transcripción y la nota "Narrado con mi voz clonada con IA"); la duración también aparece en la línea de datos y en las tarjetas, y la versión email añade el enlace "Escucha el resumen". Sin `audio` no se muestra nada.
+
+1. **Guion.** Dos archivos en `blog-src/audio-scripts/`, UTF-8, con las mismas líneas en el mismo orden (200–270 palabras, 1,5–2 min):
+   - `<slug>.txt`: lo que lee la voz. Una frase o bloque corto por línea (cada línea es un clip); números, siglas y nombres escritos como suenan ("u ge ce", "tres punto uno"); sin URLs.
+   - `<slug>.transcripcion.txt`: lo mismo con ortografía normal. Es lo que se ve en "Ver transcripción".
+2. **Voz.** Desde la raíz del repo, con la salida fuera de él:
+   ```powershell
+   & "F:\PROYECTOS\FabioAI\EDICION DE VIDEO\mi-voz\narrar.ps1" blog-src\audio-scripts\<slug>.txt "$env:TEMP\narracion\<slug>"
+   ```
+   Escucha `toma-1` y `toma-3` y elige una. `-Solo 2,4` rehace líneas sueltas. Si avisa de falta de memoria, cierra programas pesados.
+3. **MP3.** Une los clips de la toma elegida (cambia `toma-1` si elegiste la otra):
+   ```powershell
+   $d = "$env:TEMP\narracion\<slug>\toma-1"
+   [IO.File]::WriteAllLines("$d\lista.txt", [string[]](Get-ChildItem "$d\slide-*.wav" | Sort-Object Name | ForEach-Object { "file '$($_.Name)'" }))
+   New-Item -ItemType Directory -Force assets\audio\blog | Out-Null
+   ffmpeg -f concat -safe 0 -i "$d\lista.txt" -af "loudnorm=I=-16:TP=-1.5:LRA=11" -ac 1 -ar 44100 -b:a 96k -map_metadata -1 assets\audio\blog\<slug>.mp3
+   ffprobe -v error -show_entries format=duration -of csv=p=0 assets\audio\blog\<slug>.mp3   # segundos
+   ```
+4. **Front matter** del post (la duración en minutos:segundos y entre comillas):
+   ```yaml
+   audio: /assets/audio/blog/<slug>.mp3
+   audioDuration: "1:45"
+   ```
+5. `npm run build:blog` (falla si el MP3 no existe o la duración no tiene ese formato), revisa en local y commitea el MP3 junto con `blog-src/` y `blog/`. Firebase publica `assets/audio/` sin configuración extra.
+
+Si cambias el texto del artículo, revisa también el guion, la transcripción y el audio.
 
 ## Build y vista previa local
 

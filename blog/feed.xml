@@ -48,14 +48,15 @@
 <p>UGC es el formato de marketing de videos al estilo creador que se está volviendo popular en redes para promocionar herramientas o software nuevos hechos con IA, los productos AI-native.</p>
 <p>Una persona real que muestra el producto y habla como habla la gente. Eso es lo que lo diferencia de un anuncio de estudio.</p>
 <p>Para una startup de IA tiene sentido: el producto es nuevo, hay que explicarlo, y suele convencer más quien lo usa y lo cuenta que quien lo anuncia.</p>
+<figure class="gallery"><div class="gallery__grid"><img src="https://fabionogales.com/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-contenido-ia.jpg" alt="Portada vertical: Fabio sentado en su set con luces verdes y turquesa, gorro de tela, tirantes y una laptop, con el título Contenido IA, redes sociales" width="506" height="900" loading="lazy" decoding="async"><img src="https://fabionogales.com/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-canta-y-baila.jpg" alt="Portada vertical: Fabio sonríe a cámara con un micrófono de mano y una laptop, con el título Canta y baila, Motion Control" width="506" height="900" loading="lazy" decoding="async"><img src="https://fabionogales.com/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-controlas-la-ia.jpg" alt="Portada vertical: Fabio habla a cámara con un micrófono pequeño, con la pregunta ¿Controlas la IA o ella te controla?" width="506" height="900" loading="lazy" decoding="async"><img src="https://fabionogales.com/assets/img/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/video-trend-ia-pintura.jpg" alt="Portada vertical: Fabio convertido con IA en una pintura al óleo de pinceladas gruesas, con el título New Trend AI, Motion Control" width="506" height="900" loading="lazy" decoding="async"></div><figcaption>Portadas de mis videos. Puedes verlos en mi Instagram: <a href="https://www.instagram.com/fabioai_/" target="_blank" rel="noopener">@fabioai_</a></figcaption></figure>
 <h2>Mis herramientas, y por qué no me caso con ninguna</h2>
-<p>Empecé con IA generativa en local: hice todo mi trabajo, imágenes y video, en mi propia computadora con dos plataformas, A1111 (AUTOMATIC1111) y ComfyUI. Al principio la calidad del video era mala, pero los modelos mejoraron.</p>
+<p>Empecé con IA generativa en local: hice todo mi trabajo, imágenes y video, en mi propia computadora con dos plataformas, <a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank" rel="noopener">A1111 (AUTOMATIC1111)</a> y <a href="https://www.comfy.org/" target="_blank" rel="noopener">ComfyUI</a>. Al principio la calidad del video era mala, pero los modelos mejoraron.</p>
 <p>Con ComfyUI hice video a video: tomar un video real y cambiar el entorno. Con eso produje un videoclip para un artista emergente y conseguí clientes freelance.</p>
-<p>También exploré Pinokio, un panel muy popular que reúne muchas aplicaciones de IA en local. Ahí jugué con modelos locales de texto a voz y de lipsync.</p>
-<p>Un año después, las plataformas online ya eran más rápidas, más baratas y mejores que mi configuración local. Mi configuración local dejó de tener ventaja. De ahí salen tres lecciones:</p>
+<p>También exploré <a href="https://pinokio.co/" target="_blank" rel="noopener">Pinokio</a>, un panel muy popular que reúne muchas aplicaciones de IA en local. Ahí jugué con modelos locales de texto a voz y de lipsync.</p>
+<p>Un año después, las plataformas online, incluidas las de las grandes empresas, ya eran más rápidas, más baratas y mejores que mi configuración local. Mi configuración local dejó de tener ventaja. De ahí salen tres lecciones:</p>
 <ul>
 <li><strong>No te cases con la herramienta.</strong> La herramienta caduca. El criterio no.</li>
-<li><strong>Escribir prompts no bastaba.</strong> Armé GPTs y Gems inspirados en la cámara, el color y el movimiento de los videoclips de artistas urbanos internacionales. Así mis prompts hablaban como un director, no como un usuario.</li>
+<li><strong>Escribir prompts no bastaba.</strong> Armé <a href="https://help.openai.com/en/articles/8554397-creating-a-gpt" target="_blank" rel="noopener">GPTs</a> y <a href="https://support.google.com/gemini/answer/15146780" target="_blank" rel="noopener">Gems</a> inspirados en la cámara, el color y el movimiento de los videoclips de artistas urbanos internacionales. Así mis prompts hablaban como un director, no como un usuario.</li>
 <li><strong>Prueba todos los días.</strong> Un tipo de contenido a la vez: imagen, video, avatares, producto, comida, UGC. Así sé qué funciona sin adivinar.</li>
 </ul>
 <h2>La lección que no vi venir</h2>
@@ -79,6 +80,14 @@
 <h2>Lo que viene</h2>
 <p>Estoy enfocado en anuncios con IA que venden. Iré compartiendo las herramientas que pruebo, mis experimentos y lo que voy aprendiendo, incluidos los errores.</p>
 <p>Si quieres seguirlo, suscríbete a <strong>Fabio AI Lab</strong>, la newsletter de este blog. Y si quieres ver en qué trabajo, <a href="https://fabionogales.com/">esta es la web de Fabio AI</a>.</p>
+<h2>Fuentes</h2>
+<ul>
+<li><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank" rel="noopener">A1111 (AUTOMATIC1111), repositorio en GitHub</a></li>
+<li><a href="https://www.comfy.org/" target="_blank" rel="noopener">ComfyUI</a></li>
+<li><a href="https://pinokio.co/" target="_blank" rel="noopener">Pinokio</a></li>
+<li><a href="https://help.openai.com/en/articles/8554397-creating-a-gpt" target="_blank" rel="noopener">GPTs, centro de ayuda de OpenAI</a></li>
+<li><a href="https://support.google.com/gemini/answer/15146780" target="_blank" rel="noopener">Gems, Ayuda de las aplicaciones de Gemini</a></li>
+</ul>
 <p><a href="https://fabionogales.com/blog/empece-a-hacer-ugc-sin-saber-hablar-a-camara/">Leer en fabionogales.com</a></p>]]></content:encoded>
     </item>
   </channel>
