@@ -1,5 +1,5 @@
 Tu herramienta de inteligencia artificial tiene fecha de caducidad.
-Google Flow retira el 5 de diciembre tres modelos.
+Google Flow fijó para el 5 de diciembre el retiro de tres modelos.
 Son Veo 3.1 Fast, Veo 3.1 Quality y Omni Flash 1.1.
 Los reemplazos, Omni Flash 1.2 y Veo Lite, no son iguales.
 Omni hace clips de 3 a 10 segundos; con plan Google AI, hasta 15.
